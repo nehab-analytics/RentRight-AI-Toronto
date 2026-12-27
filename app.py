@@ -11,7 +11,7 @@ def load():
 df=load()
 st.image(str(ROOT/'logo.jpg'), width=650)
 st.caption('Independent civic data prototype • 2026 reporting year • Not affiliated with the City of Toronto')
-page=st.sidebar.radio('Explore', ['Home','Check My Rent','Toronto Insights','RentRight Assistant'])
+page=st.sidebar.radio('Explore', ['Home','Check My Rent','Toronto Insights'])
 st.sidebar.markdown('[Official dataset](https://open.toronto.ca/dataset/tenant-notification-for-rent-reduction/)')
 
 def norm(s):
